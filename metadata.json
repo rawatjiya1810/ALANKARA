@@ -1,0 +1,6 @@
+{
+  "name": "Alankara Bridal Beauty",
+  "description": "A premium, modern, luxury bridal beauty booking platform connecting brides with elite makeup artists, hairstylists, mehendi designers, and spa services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

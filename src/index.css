@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  
+  --color-luxury-red: #8a1a24;
+  --color-luxury-red-dark: #631017;
+  --color-rose-gold: #c39497;
+  --color-champagne-gold: #dec593;
+  --color-champagne-dark: #bba26e;
+  --color-ivory: #faf6f0;
+  --color-soft-blush: #fcf4f2;
+  --color-pearl-white: #fbfbfa;
+}
+
+/* Custom smooth luxury utility styles */
+@layer base {
+  body {
+    @apply bg-pearl-white text-zinc-800 font-sans leading-relaxed scroll-smooth;
+    background-color: var(--color-pearl-white);
+  }
+}
+
+/* Decorative modern arch */
+.luxury-arch {
+  clip-path: ellipse(50% 100% at 50% 100%);
+}
+
+.luxury-glow {
+  box-shadow: 0 0 20px rgba(222, 197, 147, 0.2);
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 30px rgba(138, 26, 36, 0.15);
+}
+
+/* Animation utilities */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes slow-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 30s linear infinite;
+}
